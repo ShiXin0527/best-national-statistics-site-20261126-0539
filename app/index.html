@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NationLens — Country Statistics Explorer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230e7a6d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">NationLens</a>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-nav="home">Overview</a>
+    <a href="#/rankings" data-nav="rankings">Rankings</a>
+    <a href="#/compare" data-nav="compare">Compare</a>
+    <a href="#/about" data-nav="about">Sources</a>
+  </nav>
+  <label class="topsearch">Search
+    <input id="topSearch" type="search" placeholder="Type a country, e.g. Japan" autocomplete="off">
+  </label>
+</header>
+<main id="view" aria-live="polite"></main>
+<footer class="foot">
+  <p>NationLens is an original statistics explorer. Figures are approximate, compiled from World Bank
+  World Development Indicators 2024 and UN World Population Prospects 2024; see <a href="#/about">Sources</a>.</p>
+  <p>Works fully offline from these static files — no network request is made.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
